@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IST Time Zone Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>IST Time Zone Converter</h1>
+    
+    <label for="baseTimeZone">From Time Zone:</label>
+    <select id="baseTimeZone"></select>
+
+    <label for="targetTimeZone">To Time Zone:</label>
+    <select id="targetTimeZone"></select>
+
+    <label for="inputTime">Enter Time (HH:MM):</label>
+    <input type="time" id="inputTime" required/>
+
+    <button onclick="convertTime()">Convert</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/luxon@3/build/global/luxon.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
